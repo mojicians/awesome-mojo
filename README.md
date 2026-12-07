@@ -187,6 +187,7 @@ If you want to contribute, please read [this guide](contributing.md).
 * [wgpu-mojo](https://github.com/Hundo1018/wgpu-mojo) - Wgpu-native binding for Mojo🔥.
 * [mojo-sdl](https://github.com/msteele/mojo-sdl) - Minimal SDL2 binding for Mojo🔥.
 * [momanim](https://github.com/josiahls/momanim) - A CPU- and GPU-accelerated 2D animation framework inspired by Manim.
+* [Create](https://github.com/create-framework/create) - A creative coding library for sketches, 2D games, simulations and visualisations.
 
 ### UI
 
